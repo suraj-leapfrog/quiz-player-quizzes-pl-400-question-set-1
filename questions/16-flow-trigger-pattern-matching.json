@@ -1,0 +1,28 @@
+{
+  "id": "pl400-flow-trigger-pattern-matching",
+  "type": "matching",
+  "question": "Match each automation need to the most suitable Power Automate trigger pattern.",
+  "sourceItems": [
+    "Run when a Dataverse row is modified",
+    "Run every Monday at 06:00",
+    "Run when an HTTP callback is received",
+    "Run only after user button click in app",
+    "Run when approval outcome is finalized"
+  ],
+  "targetSlots": [
+    "Dataverse trigger",
+    "Recurrence trigger",
+    "HTTP request trigger",
+    "Power Apps trigger",
+    "Approval completion path"
+  ],
+  "correctMapping": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "explanation": "Each trigger pattern maps to a distinct execution model in Power Automate. Dataverse triggers are event-driven for data changes, while recurrence supports schedule-based jobs. HTTP request triggers enable external callbacks and integrations. Power Apps-triggered flows support explicit user interaction, and approval outcomes drive conditional completion branches.",
+  "category": "Create and configure Power Automate"
+}

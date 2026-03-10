@@ -1,0 +1,24 @@
+{
+  "id": "pl400-custom-connector-auth-pattern",
+  "question": "Which authentication pattern is generally preferred for enterprise custom connectors calling secured APIs?",
+  "options": [
+    {
+      "text": "OAuth 2.0 with delegated or application scopes as appropriate",
+      "correct": true
+    },
+    {
+      "text": "Hard-coded username and password in action definitions",
+      "correct": false
+    },
+    {
+      "text": "Anonymous access for all operations",
+      "correct": false
+    },
+    {
+      "text": "A shared static token pasted into every flow action",
+      "correct": false
+    }
+  ],
+  "explanation": "OAuth 2.0 provides modern token-based authentication with controllable scopes, rotation, and policy enforcement. It aligns with enterprise identity governance and conditional access practices. Hard-coded credentials and static tokens are difficult to rotate and increase credential leakage risk. Anonymous access is unsuitable for protected business APIs.",
+  "category": "Develop integrations"
+}

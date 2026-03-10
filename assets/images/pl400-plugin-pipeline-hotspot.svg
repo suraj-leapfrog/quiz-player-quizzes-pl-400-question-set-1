@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <rect width="800" height="600" fill="#F8FAFD"/>
+  <rect x="40" y="40" width="720" height="520" rx="14" fill="#FFFFFF" stroke="#6B4EFF" stroke-width="2"/>
+  <text x="60" y="85" font-family="Segoe UI, Arial" font-size="24" font-weight="700" fill="#4A2FBF">Dataverse Operation Pipeline</text>
+  <text x="60" y="112" font-family="Segoe UI, Arial" font-size="14" fill="#5D4AA8">Identify the correct execution zone for the stated customization behavior</text>
+
+  <rect x="80" y="170" width="640" height="90" rx="8" fill="#EEF2FF" stroke="#B9AEFF"/>
+  <text x="100" y="220" font-family="Segoe UI, Arial" font-size="20" font-weight="600" fill="#4A2FBF">PreValidation</text>
+
+  <rect x="80" y="280" width="640" height="90" rx="8" fill="#EAF5FF" stroke="#9ED0FF"/>
+  <text x="100" y="330" font-family="Segoe UI, Arial" font-size="20" font-weight="600" fill="#0B5A9D">PreOperation</text>
+
+  <rect x="80" y="390" width="640" height="90" rx="8" fill="#E8FFF3" stroke="#9DE0BD"/>
+  <text x="100" y="440" font-family="Segoe UI, Arial" font-size="20" font-weight="600" fill="#1E7D49">PostOperation</text>
+
+  <text x="540" y="220" font-family="Segoe UI, Arial" font-size="14" fill="#4A2FBF">Before transaction</text>
+  <text x="540" y="330" font-family="Segoe UI, Arial" font-size="14" fill="#0B5A9D">Inside transaction</text>
+  <text x="540" y="440" font-family="Segoe UI, Arial" font-size="14" fill="#1E7D49">After core operation</text>
+</svg>

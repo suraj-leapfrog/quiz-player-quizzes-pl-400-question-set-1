@@ -1,0 +1,24 @@
+{
+  "id": "pl400-solution-layering-strategy",
+  "question": "Which ALM practice best prevents unmanaged drift while multiple teams deliver PL-400 solution components?",
+  "options": [
+    {
+      "text": "Directly edit production customizations as needed",
+      "correct": false
+    },
+    {
+      "text": "Use solution segmentation in source control and promote managed builds through pipelines",
+      "correct": true
+    },
+    {
+      "text": "Keep all components in one unmanaged default solution forever",
+      "correct": false
+    },
+    {
+      "text": "Avoid versioning because Dataverse stores metadata history",
+      "correct": false
+    }
+  ],
+  "explanation": "Segmented solutions with source control and pipeline-driven promotion enable parallel team delivery while preserving governance. Managed deployments reduce accidental overwrites and make release state explicit. Editing production directly breaks traceability and complicates rollback. Relying on the default solution alone does not provide controlled packaging, dependency management, or release quality gates.",
+  "category": "Create a technical design"
+}

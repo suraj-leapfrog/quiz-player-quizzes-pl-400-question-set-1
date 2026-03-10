@@ -1,0 +1,28 @@
+{
+  "id": "pl400-command-customization-matching",
+  "type": "matching",
+  "question": "Match each user-experience objective to the most suitable command customization approach.",
+  "sourceItems": [
+    "Show action only when status is Active",
+    "Launch custom page dialog from grid",
+    "Prompt user confirmation before bulk action",
+    "Disable action for read-only roles",
+    "Open external URL with current row id"
+  ],
+  "targetSlots": [
+    "Display rule",
+    "Command action",
+    "Client script confirmation",
+    "Enable rule",
+    "Parameterized navigation"
+  ],
+  "correctMapping": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "explanation": "Display rules control visibility based on contextual conditions, while enable rules control whether visible commands can execute. Command actions define what happens when users click the button, including opening custom pages. Confirmation prompts are commonly implemented through client scripting patterns for safety on bulk operations. Parameterized navigation enables context-preserving links to external systems.",
+  "category": "Extend the user experience"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "pl400-evergrove-alm-design-fill-blanks",
+  "type": "fill-blank",
+  "question": "Complete each ALM statement for **Evergrove Energy** by selecting the correct term.",
+  "caseStudy": "scenarios/case_study_evergrove_energy.json",
+  "blanks": [
+    {
+      "id": "managed-prod",
+      "label": "Production should receive solution components as ___ solutions to protect baseline integrity.",
+      "options": [
+        "managed",
+        "unmanaged",
+        "temporary"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "connection-refs",
+      "label": "Cloud flows in solutions should use ___ to reduce post-deployment rework.",
+      "options": [
+        "inline credentials",
+        "connection references",
+        "personal gateways"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "pipeline-stage",
+      "label": "Validation of release candidates should occur in a dedicated ___ environment before production.",
+      "options": [
+        "archive",
+        "test",
+        "backup"
+      ],
+      "correctIndex": 1
+    }
+  ],
+  "explanation": "Managed solutions are the standard for production because they enforce controlled customization boundaries. Connection references decouple flow logic from environment-specific connections, which supports repeatable deployments. A dedicated test stage catches defects before customer impact and supports structured sign-off. Together, these choices create a predictable and auditable release process.",
+  "category": "Create a technical design"
+}

@@ -1,0 +1,24 @@
+{
+  "id": "pl400-api-throttling-backoff-decision",
+  "question": "An external service intermittently returns HTTP 429 for high-load periods. Which strategy is most appropriate?",
+  "options": [
+    {
+      "text": "Retry immediately in a tight loop until success",
+      "correct": false
+    },
+    {
+      "text": "Use exponential backoff with capped retries and logging",
+      "correct": true
+    },
+    {
+      "text": "Disable all retries permanently",
+      "correct": false
+    },
+    {
+      "text": "Increase payload size to reduce request count in each call",
+      "correct": false
+    }
+  ],
+  "explanation": "HTTP 429 indicates throttling, so exponential backoff is the recommended approach to reduce pressure while preserving reliability. Capped retries and logging provide operational visibility and prevent infinite loops. Tight-loop retries typically worsen throttling and can trigger broader outages. Disabling retries entirely may drop recoverable transactions and reduce process resilience.",
+  "category": "Develop integrations"
+}

@@ -1,0 +1,25 @@
+{
+  "id": "pl400-security-role-inheritance-choices",
+  "type": "multi",
+  "question": "Which two statements about Dataverse security role design are correct? (Choose two.)",
+  "options": [
+    {
+      "text": "Users can receive effective privileges from multiple assigned roles",
+      "correct": true
+    },
+    {
+      "text": "Security roles are ignored when records are team-owned",
+      "correct": false
+    },
+    {
+      "text": "Business unit structure influences scope boundaries for privileges",
+      "correct": true
+    },
+    {
+      "text": "Column security profiles automatically replace all role privileges",
+      "correct": false
+    }
+  ],
+  "explanation": "Dataverse evaluates the union of privileges from assigned security roles, which is important for composite responsibility models. Privilege scope is tied to business unit context, so organizational design directly affects access boundaries. Team ownership still relies on underlying role and privilege mechanics. Column security profiles complement, rather than replace, role-based table permissions.",
+  "category": "Configure Microsoft Dataverse"
+}

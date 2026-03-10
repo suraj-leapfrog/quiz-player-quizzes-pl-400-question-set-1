@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <rect width="800" height="600" fill="#F4F9FF"/>
+  <rect x="40" y="40" width="720" height="520" rx="12" fill="#FFFFFF" stroke="#0078D4" stroke-width="2"/>
+  <text x="60" y="82" font-family="Segoe UI, Arial" font-size="24" font-weight="700" fill="#004578">Power Apps Requirement Fitboard</text>
+  <text x="60" y="110" font-family="Segoe UI, Arial" font-size="14" fill="#275D93">Choose the best app model or capability for each requirement</text>
+
+  <rect x="70" y="140" width="660" height="380" rx="10" fill="#FAFCFF" stroke="#B4D6FA"/>
+  <line x1="70" y1="216" x2="730" y2="216" stroke="#B4D6FA"/>
+  <line x1="70" y1="292" x2="730" y2="292" stroke="#B4D6FA"/>
+  <line x1="70" y1="368" x2="730" y2="368" stroke="#B4D6FA"/>
+  <line x1="500" y1="140" x2="500" y2="520" stroke="#B4D6FA"/>
+
+  <text x="90" y="185" font-family="Segoe UI, Arial" font-size="15" fill="#004578">Requirement 1: Data-heavy operations with governed navigation</text>
+  <text x="90" y="261" font-family="Segoe UI, Arial" font-size="15" fill="#004578">Requirement 2: Pixel-level mobile-first user interactions</text>
+  <text x="90" y="337" font-family="Segoe UI, Arial" font-size="15" fill="#004578">Requirement 3: Offline support for custom inspection tasks</text>
+  <text x="90" y="413" font-family="Segoe UI, Arial" font-size="15" fill="#004578">Requirement 4: Quick analytics over Dataverse views</text>
+
+  <rect x="520" y="160" width="180" height="32" rx="6" fill="#E8F3FF" stroke="#0078D4"/>
+  <rect x="520" y="236" width="180" height="32" rx="6" fill="#E8F3FF" stroke="#0078D4"/>
+  <rect x="520" y="312" width="180" height="32" rx="6" fill="#E8F3FF" stroke="#0078D4"/>
+  <rect x="520" y="388" width="180" height="32" rx="6" fill="#E8F3FF" stroke="#0078D4"/>
+  <text x="540" y="181" font-family="Segoe UI, Arial" font-size="12" fill="#004578">Select answer ▾</text>
+  <text x="540" y="257" font-family="Segoe UI, Arial" font-size="12" fill="#004578">Select answer ▾</text>
+  <text x="540" y="333" font-family="Segoe UI, Arial" font-size="12" fill="#004578">Select answer ▾</text>
+  <text x="540" y="409" font-family="Segoe UI, Arial" font-size="12" fill="#004578">Select answer ▾</text>
+</svg>

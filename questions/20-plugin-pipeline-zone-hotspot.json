@@ -1,0 +1,32 @@
+{
+  "id": "pl400-plugin-pipeline-zone-hotspot",
+  "type": "hotspot",
+  "question": "Click the pipeline zone where synchronous validation should run **inside** the transaction but **before** the main operation is committed.",
+  "image": "assets/images/pl400-plugin-pipeline-hotspot.svg",
+  "zones": [
+    {
+      "x1": 10,
+      "y1": 28,
+      "x2": 90,
+      "y2": 43,
+      "label": "PreValidation"
+    },
+    {
+      "x1": 10,
+      "y1": 46,
+      "x2": 90,
+      "y2": 61,
+      "label": "PreOperation"
+    },
+    {
+      "x1": 10,
+      "y1": 64,
+      "x2": 90,
+      "y2": 79,
+      "label": "PostOperation"
+    }
+  ],
+  "correctZone": 1,
+  "explanation": "PreOperation runs within the database transaction and executes before the platform persists the final core operation. That makes it a strong choice for validation and mutation logic requiring transactional consistency. PreValidation occurs earlier and may run before security checks complete. PostOperation executes after the core platform action and is better suited for follow-up actions.",
+  "category": "Extend the platform"
+}

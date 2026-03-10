@@ -1,0 +1,17 @@
+{
+  "id": "case_study_blueorbit_clinics",
+  "tabs": [
+    {
+      "title": "Company Overview",
+      "content": "**BlueOrbit Clinics** operates a network of outpatient specialty clinics and wants to modernize appointment intake, care coordination, and follow-up tasks. The organization needs a model-driven app for coordinators and a lightweight canvas app for floor staff.\n\nThe compliance office requires strict control of who can view sensitive care notes and diagnosis metadata."
+    },
+    {
+      "title": "Process Challenges",
+      "content": "- Staff currently duplicate patient-visit notes across two systems.\n- Escalations are inconsistent when follow-up tasks miss due dates.\n- Front-desk users need a fast UI with role-specific commands.\n- Managers want dashboards for unresolved care transitions."
+    },
+    {
+      "title": "Requirements",
+      "content": "**Technical Requirements:**\n- Configure app navigation by role and keep forms streamlined.\n- Implement command visibility based on visit status and user role.\n- Track operational metrics for overdue follow-up tasks.\n\n**Security Requirements:**\n- Sensitive columns must be restricted to authorized clinicians.\n- Support field-level protection without duplicating tables.\n- Ensure auditability for updates to protected fields."
+    }
+  ]
+}

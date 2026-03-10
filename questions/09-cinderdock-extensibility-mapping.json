@@ -1,0 +1,29 @@
+{
+  "id": "pl400-cinderdock-extensibility-mapping",
+  "type": "matching",
+  "question": "Match each extensibility requirement to the most suitable Power Platform component.",
+  "caseStudy": "scenarios/case_study_cinderdock_logistics.json",
+  "sourceItems": [
+    "Synchronous validation before save",
+    "Reusable server operation callable by multiple clients",
+    "Long-running notification orchestration",
+    "Event from Dataverse row create/update",
+    "Client-side command visibility by context"
+  ],
+  "targetSlots": [
+    "Plugin",
+    "Custom API",
+    "Cloud flow",
+    "Dataverse trigger",
+    "Command bar rule"
+  ],
+  "correctMapping": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "explanation": "Synchronous pre-save checks belong in plugins because they execute in the transaction pipeline. Custom APIs provide reusable, governed server operations across channels. Cloud flows are ideal for asynchronous, long-running orchestration and notifications. Dataverse triggers respond to row-level changes, while command bar rules control contextual UI action visibility.",
+  "category": "Extend the platform"
+}

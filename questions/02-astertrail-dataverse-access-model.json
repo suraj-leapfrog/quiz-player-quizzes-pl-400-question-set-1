@@ -1,0 +1,26 @@
+{
+  "id": "pl400-astertrail-dataverse-access-model",
+  "type": "multi",
+  "question": "Based on the requirements for **AsterTrail Manufacturing**, which two design choices best implement plant and regional data boundaries in Dataverse? (Choose two.)",
+  "caseStudy": "scenarios/case_study_astertrail_manufacturing.json",
+  "options": [
+    {
+      "text": "Create business units aligned to regions and use owner teams for plant records",
+      "correct": true
+    },
+    {
+      "text": "Grant organization-level read/write access to all plant operators",
+      "correct": false
+    },
+    {
+      "text": "Assign security roles with user/team scope for plant operations and broader scope for regional managers",
+      "correct": true
+    },
+    {
+      "text": "Store plant identifier only in a text column and rely on form filtering",
+      "correct": false
+    }
+  ],
+  "explanation": "Business unit hierarchy plus team-based ownership is a standard Dataverse pattern for partitioning access by organizational boundaries. Security roles with appropriate scope levels enforce least privilege while still enabling regional oversight. Organization-level access for all operators ignores the requirement for plant-level segregation. UI-only filtering does not provide data-layer security and can be bypassed through other entry points such as advanced find or APIs.",
+  "category": "Configure Microsoft Dataverse"
+}

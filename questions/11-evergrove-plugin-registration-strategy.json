@@ -1,0 +1,26 @@
+{
+  "id": "pl400-evergrove-plugin-registration-strategy",
+  "type": "multi",
+  "question": "Based on the requirements for **Evergrove Energy**, which two choices are most appropriate when implementing critical server-side validation logic? (Choose two.)",
+  "caseStudy": "scenarios/case_study_evergrove_energy.json",
+  "options": [
+    {
+      "text": "Register plugin steps in PreOperation for transaction-aware validation",
+      "correct": true
+    },
+    {
+      "text": "Rely exclusively on client-side script checks for regulatory data",
+      "correct": false
+    },
+    {
+      "text": "Use secure/unsecure configuration and assembly management through solutions",
+      "correct": true
+    },
+    {
+      "text": "Run all validations in manually triggered flows",
+      "correct": false
+    }
+  ],
+  "explanation": "PreOperation registration supports validation inside the transaction boundary, which is crucial for consistent enforcement. Managing plugin assemblies and configuration through solution-aware processes supports governance and repeatable ALM. Client-side scripts can improve UX but cannot serve as the sole compliance control. Manual flows are asynchronous and user-dependent, making them unsuitable as the primary enforcement mechanism for critical validation.",
+  "category": "Extend the platform"
+}

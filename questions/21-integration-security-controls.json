@@ -1,0 +1,25 @@
+{
+  "id": "pl400-integration-security-controls",
+  "type": "multi",
+  "question": "Which two practices strengthen security for Power Platform integrations with external APIs? (Choose two.)",
+  "options": [
+    {
+      "text": "Store secrets in secure configuration such as Azure Key Vault-backed patterns",
+      "correct": true
+    },
+    {
+      "text": "Embed long-lived credentials in JavaScript resources",
+      "correct": false
+    },
+    {
+      "text": "Apply least-privilege scopes for service principals and connectors",
+      "correct": true
+    },
+    {
+      "text": "Share one global admin account for all integrations",
+      "correct": false
+    }
+  ],
+  "explanation": "Secret management and least-privilege identity design are foundational integration security controls. They reduce blast radius and support rotation, auditing, and policy enforcement. Embedding credentials in client resources exposes sensitive material. Shared admin identities reduce accountability and create excessive privilege risk.",
+  "category": "Develop integrations"
+}

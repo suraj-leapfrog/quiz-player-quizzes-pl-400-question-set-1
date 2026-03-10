@@ -1,0 +1,24 @@
+{
+  "id": "pl400-app-lifecycle-feature-flags",
+  "question": "Which approach best supports gradual rollout of new app features with minimal disruption?",
+  "options": [
+    {
+      "text": "Deploy unfinished features directly to all users",
+      "correct": false
+    },
+    {
+      "text": "Use environment variables and role-targeted exposure in managed releases",
+      "correct": true
+    },
+    {
+      "text": "Maintain one unmanaged production app with no versioning",
+      "correct": false
+    },
+    {
+      "text": "Block all updates until annual release windows",
+      "correct": false
+    }
+  ],
+  "explanation": "Environment variables and controlled role exposure provide practical feature-flag-like behavior in Power Platform ALM. This allows teams to release safely and validate with limited audiences before broad adoption. Unmanaged production-only models reduce control and observability. Deferring all updates to infrequent windows slows value delivery and increases batch-change risk.",
+  "category": "Create and configure Power Apps"
+}

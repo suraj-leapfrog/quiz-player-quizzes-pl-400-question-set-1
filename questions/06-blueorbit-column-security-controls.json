@@ -1,0 +1,26 @@
+{
+  "id": "pl400-blueorbit-column-security-controls",
+  "type": "multi",
+  "question": "Based on the requirements for **BlueOrbit Clinics**, which two actions are required to secure sensitive columns without duplicating tables? (Choose two.)",
+  "caseStudy": "scenarios/case_study_blueorbit_clinics.json",
+  "options": [
+    {
+      "text": "Enable column security on sensitive columns and assign a field security profile",
+      "correct": true
+    },
+    {
+      "text": "Use JavaScript to hide fields from unauthorized users",
+      "correct": false
+    },
+    {
+      "text": "Grant profile privileges to clinician roles that need read/update access",
+      "correct": true
+    },
+    {
+      "text": "Create separate sensitive and non-sensitive copies of the same table",
+      "correct": false
+    }
+  ],
+  "explanation": "Column security plus field security profiles provides enforceable, server-side control of sensitive data. Assigning proper privileges through profiles ensures only authorized clinician roles can access protected values. Hiding fields with JavaScript is not a security boundary because data can still be queried through APIs or exports if permissions allow. Duplicating tables to simulate field-level security increases maintenance burden and data integrity risk.",
+  "category": "Configure Microsoft Dataverse"
+}

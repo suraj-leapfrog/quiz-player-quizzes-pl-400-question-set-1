@@ -1,0 +1,25 @@
+{
+  "id": "pl400-evergrove-canvas-performance-tuning",
+  "question": "Based on the requirements for **Evergrove Energy**, which design decision best improves startup performance for field tablets?",
+  "caseStudy": "scenarios/case_study_evergrove_energy.json",
+  "options": [
+    {
+      "text": "Load every table into collections during app OnStart",
+      "correct": false
+    },
+    {
+      "text": "Use delegation-friendly queries and load only task-relevant records on demand",
+      "correct": true
+    },
+    {
+      "text": "Embed all business logic in hidden controls",
+      "correct": false
+    },
+    {
+      "text": "Disable app telemetry to reduce payload size",
+      "correct": false
+    }
+  ],
+  "explanation": "Delegation-aware filtering and just-in-time data loading usually provide the biggest performance gains for field scenarios. This approach reduces initial payload and keeps rendering responsive on constrained devices. Preloading all data creates long startup times and high memory pressure. Disabling telemetry does not materially solve data query inefficiency and harms operational observability.",
+  "category": "Create and configure Power Apps"
+}

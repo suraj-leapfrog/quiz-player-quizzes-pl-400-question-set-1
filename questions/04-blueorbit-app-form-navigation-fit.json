@@ -1,0 +1,25 @@
+{
+  "id": "pl400-blueorbit-app-form-navigation-fit",
+  "question": "Based on the requirements for **BlueOrbit Clinics**, which approach best keeps clinician forms focused while preserving role-based navigation?",
+  "caseStudy": "scenarios/case_study_blueorbit_clinics.json",
+  "options": [
+    {
+      "text": "Build a single large form with all fields visible to every role",
+      "correct": false
+    },
+    {
+      "text": "Use app designer to limit sitemap areas by role and use form variants per persona",
+      "correct": true
+    },
+    {
+      "text": "Use one canvas app only, with no model-driven components",
+      "correct": false
+    },
+    {
+      "text": "Duplicate tables per role to reduce navigation complexity",
+      "correct": false
+    }
+  ],
+  "explanation": "Role-scoped sitemap navigation and persona-specific form variants are the most maintainable way to tailor model-driven experiences in healthcare operations. This configuration reduces visual noise and aligns users to task-centric workflows without duplicating core data entities. A single giant form harms usability and increases entry errors. Duplicating tables by role introduces synchronization issues and unnecessary data model complexity.",
+  "category": "Create and configure Power Apps"
+}

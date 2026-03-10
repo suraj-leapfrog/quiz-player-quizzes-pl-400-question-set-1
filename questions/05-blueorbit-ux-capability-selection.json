@@ -1,0 +1,67 @@
+{
+  "id": "pl400-blueorbit-ux-capability-selection",
+  "type": "hotspot-dropdown",
+  "question": "Select the most appropriate capability for each BlueOrbit scenario in the matrix.",
+  "caseStudy": "scenarios/case_study_blueorbit_clinics.json",
+  "image": "assets/images/pl400-clinician-ux-dropdown.svg",
+  "dropdowns": [
+    {
+      "label": "Scenario A: Status-based command visibility on visit form.",
+      "position": {
+        "x": 67,
+        "y": 30
+      },
+      "options": [
+        "Business rule",
+        "Command bar rule",
+        "Connection reference",
+        "Alternate key"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "label": "Scenario B: Restrict sensitive diagnosis columns.",
+      "position": {
+        "x": 67,
+        "y": 43
+      },
+      "options": [
+        "Field security profile",
+        "Form section lock",
+        "Modern command",
+        "Table ownership"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "label": "Scenario C: Escalate overdue follow-up tasks.",
+      "position": {
+        "x": 67,
+        "y": 56
+      },
+      "options": [
+        "Synchronous plugin",
+        "Business process flow stage",
+        "Cloud flow with escalation path",
+        "Calculated column"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "label": "Scenario D: Fast mobile check-in interactions.",
+      "position": {
+        "x": 67,
+        "y": 69
+      },
+      "options": [
+        "Canvas app",
+        "AI Builder model",
+        "Audit history",
+        "Duplicate detection rule"
+      ],
+      "correctIndex": 0
+    }
+  ],
+  "explanation": "Command bar rules are purpose-built for context-sensitive action visibility. Field security profiles enforce column-level protection at the platform layer rather than only in UI. Overdue escalations are best handled by cloud flows that can include timers, reminders, and branching. A canvas app is typically the best fit for fast, mobile-centric interactions requiring tailored layouts and controls.",
+  "category": "Extend the user experience"
+}

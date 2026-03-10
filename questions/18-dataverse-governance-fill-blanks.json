@@ -1,0 +1,39 @@
+{
+  "id": "pl400-dataverse-governance-fill-blanks",
+  "type": "fill-blank",
+  "question": "Complete each Dataverse governance statement by selecting the correct term.",
+  "blanks": [
+    {
+      "id": "audit",
+      "label": "To track historical value changes for compliance, enable ___ on the table and columns.",
+      "options": [
+        "auditing",
+        "duplicate detection",
+        "rollup"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "duplicate",
+      "label": "To reduce creation of similar records at entry time, configure ___ rules.",
+      "options": [
+        "hierarchy",
+        "duplicate detection",
+        "calculated"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "retention",
+      "label": "Long-term record lifecycle should be governed by organizational ___ policies.",
+      "options": [
+        "retention",
+        "branding",
+        "command bar"
+      ],
+      "correctIndex": 0
+    }
+  ],
+  "explanation": "Auditing captures who changed what and when, which is essential for regulated workloads. Duplicate detection rules reduce data quality issues at creation and update points. Retention policies guide lawful and operationally sound data lifecycle decisions. Together, these controls improve trustworthiness, compliance posture, and operational reporting.",
+  "category": "Configure Microsoft Dataverse"
+}

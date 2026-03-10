@@ -1,0 +1,39 @@
+{
+  "id": "pl400-plugin-context-fill-blanks",
+  "type": "fill-blank",
+  "question": "Complete the plugin execution context statements.",
+  "blanks": [
+    {
+      "id": "message-name",
+      "label": "The operation being handled (such as Create or Update) is available in the ___ property.",
+      "options": [
+        "MessageName",
+        "CorrelationId",
+        "Depth"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "input-params",
+      "label": "Incoming entity data is typically read from ___ in the execution context.",
+      "options": [
+        "OutputParameters",
+        "InputParameters",
+        "SharedVariables only"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "depth-guard",
+      "label": "To reduce recursive re-entry risk, plugins often check execution ___.",
+      "options": [
+        "Depth",
+        "ModeLabel",
+        "SolutionName"
+      ],
+      "correctIndex": 0
+    }
+  ],
+  "explanation": "MessageName identifies the triggering platform operation and is core to conditional plugin logic. InputParameters carries request payload elements such as Target entities for Create and Update messages. Depth is often checked to prevent unintended recursion and runaway execution chains. Correct use of execution context improves reliability and diagnosability.",
+  "category": "Extend the platform"
+}

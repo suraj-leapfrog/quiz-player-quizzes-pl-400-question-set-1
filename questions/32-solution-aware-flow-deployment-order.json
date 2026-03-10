@@ -1,0 +1,19 @@
+{
+  "id": "pl400-solution-aware-flow-deployment-order",
+  "type": "ordering",
+  "question": "Arrange the deployment steps for solution-aware cloud flows using connection references.",
+  "items": [
+    "Import managed solution into target environment",
+    "Create and validate connection references in source solution",
+    "Bind target environment connections during import",
+    "Run post-deployment smoke test for trigger and actions"
+  ],
+  "correctOrder": [
+    "Create and validate connection references in source solution",
+    "Import managed solution into target environment",
+    "Bind target environment connections during import",
+    "Run post-deployment smoke test for trigger and actions"
+  ],
+  "explanation": "Connection references must be defined and validated in source before packaging and deployment. Managed solution import establishes versioned components in the target environment. Connection binding then maps references to environment-specific authenticated connections. A smoke test confirms trigger wiring and action execution after deployment.",
+  "category": "Create and configure Power Automate"
+}

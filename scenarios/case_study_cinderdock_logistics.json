@@ -1,0 +1,17 @@
+{
+  "id": "case_study_cinderdock_logistics",
+  "tabs": [
+    {
+      "title": "Company Overview",
+      "content": "**CinderDock Logistics** manages temperature-sensitive shipments for regional grocery distribution. The company needs to automate exception handling when sensor telemetry indicates route delays or refrigeration variance.\n\nDispatchers, warehouse supervisors, and account managers all participate in the remediation workflow."
+    },
+    {
+      "title": "Solution Goals",
+      "content": "- Trigger automated flows when a shipment exception is logged.\n- Escalate unresolved issues to supervisors after policy thresholds.\n- Expose extension points for custom validation logic before final resolution.\n- Integrate with partner APIs that publish delay notifications."
+    },
+    {
+      "title": "Constraints",
+      "content": "**Operational Constraints:**\n- Peak windows produce bursts of exception events.\n- Some partner endpoints are unstable and may timeout.\n\n**Governance Constraints:**\n- Business users maintain most automation rules.\n- Critical validation logic must remain centrally controlled by developers."
+    }
+  ]
+}

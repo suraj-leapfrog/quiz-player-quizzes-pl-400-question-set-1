@@ -1,0 +1,24 @@
+{
+  "id": "pl400-dataverse-upsert-alternate-keys",
+  "question": "When integrating external systems, why are Dataverse alternate keys useful?",
+  "options": [
+    {
+      "text": "They replace security roles for all access decisions",
+      "correct": false
+    },
+    {
+      "text": "They allow idempotent upsert operations based on business identifiers",
+      "correct": true
+    },
+    {
+      "text": "They force every table to become activity-enabled",
+      "correct": false
+    },
+    {
+      "text": "They disable duplicate detection checks",
+      "correct": false
+    }
+  ],
+  "explanation": "Alternate keys provide a stable business identifier path for update-or-insert integration patterns, improving idempotency. This avoids duplicate records when external systems re-send the same entity payload. They do not replace authorization controls and do not alter activity capabilities. Proper key design complements duplicate detection and overall data quality strategy.",
+  "category": "Configure Microsoft Dataverse"
+}

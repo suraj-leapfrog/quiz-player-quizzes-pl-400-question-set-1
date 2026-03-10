@@ -1,0 +1,20 @@
+{
+  "id": "pl400-cinderdock-approval-escalation-sequence",
+  "type": "ordering",
+  "question": "Based on the requirements for **CinderDock Logistics**, arrange the cloud flow steps for exception escalation in the correct order.",
+  "caseStudy": "scenarios/case_study_cinderdock_logistics.json",
+  "items": [
+    "Check whether acknowledgment was received before SLA timeout",
+    "Create shipment exception record",
+    "Escalate to supervisor and notify account manager",
+    "Start approval/wait window for dispatcher response"
+  ],
+  "correctOrder": [
+    "Create shipment exception record",
+    "Start approval/wait window for dispatcher response",
+    "Check whether acknowledgment was received before SLA timeout",
+    "Escalate to supervisor and notify account manager"
+  ],
+  "explanation": "The flow should begin by creating a durable exception record that all later actions reference. It then opens a controlled response window and waits for dispatcher acknowledgment. After the wait condition expires, the flow evaluates whether SLA criteria were met. Only unresolved items should escalate to supervisors and downstream stakeholders.",
+  "category": "Create and configure Power Automate"
+}

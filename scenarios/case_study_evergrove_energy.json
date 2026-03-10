@@ -1,0 +1,17 @@
+{
+  "id": "case_study_evergrove_energy",
+  "tabs": [
+    {
+      "title": "Company Overview",
+      "content": "**Evergrove Energy** provides grid inspection and maintenance services across three regions. It plans to replace a custom legacy portal with Power Platform solutions for field inspections, issue triage, and regulatory reporting.\n\nThe program includes multiple scrum teams and a release management office responsible for environment governance."
+    },
+    {
+      "title": "ALM Objectives",
+      "content": "- Enforce controlled promotion from development to test to production.\n- Use solution-aware deployment for app components and automations.\n- Minimize manual post-deployment reconfiguration.\n- Keep rollback risk low during monthly release waves."
+    },
+    {
+      "title": "Technical Requirements",
+      "content": "**Platform Requirements:**\n- Centralize complex business validation in reusable server-side logic.\n- Optimize app startup and data retrieval for field engineers on tablets.\n- Preserve regional data boundaries while supporting executive reporting.\n\n**Security Requirements:**\n- Restrict sensitive asset risk ratings to authorized roles.\n- Maintain complete audit trails for compliance reviews."
+    }
+  ]
+}

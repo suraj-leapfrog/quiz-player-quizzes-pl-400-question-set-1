@@ -1,0 +1,25 @@
+{
+  "id": "pl400-dataverse-relationship-behavior-choice",
+  "type": "multi",
+  "question": "A developer is modeling parent-child records in Dataverse. Which two considerations are most important when selecting relationship behavior? (Choose two.)",
+  "options": [
+    {
+      "text": "Whether assign/share/reparent operations should cascade",
+      "correct": true
+    },
+    {
+      "text": "Whether table display names are localized",
+      "correct": false
+    },
+    {
+      "text": "Whether delete behavior should remove or preserve child records",
+      "correct": true
+    },
+    {
+      "text": "Whether the app icon uses custom branding",
+      "correct": false
+    }
+  ],
+  "explanation": "Cascade settings directly control ownership and access propagation in parent-child data operations. Delete behavior is also critical because it determines retention and referential impact during parent removal. Localization and branding affect usability but not relationship integrity. Correct cascade design prevents both overexposure and accidental data loss.",
+  "category": "Configure Microsoft Dataverse"
+}

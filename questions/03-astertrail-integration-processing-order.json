@@ -1,0 +1,20 @@
+{
+  "id": "pl400-astertrail-integration-processing-order",
+  "type": "ordering",
+  "question": "Based on the requirements for **AsterTrail Manufacturing**, arrange the integration handling steps in the most reliable order.",
+  "caseStudy": "scenarios/case_study_astertrail_manufacturing.json",
+  "items": [
+    "Retry transient failures with exponential backoff",
+    "Capture incident outcome event in Dataverse",
+    "Send payload to ERP API endpoint",
+    "Write failed attempts to a dead-letter table for support review"
+  ],
+  "correctOrder": [
+    "Capture incident outcome event in Dataverse",
+    "Send payload to ERP API endpoint",
+    "Retry transient failures with exponential backoff",
+    "Write failed attempts to a dead-letter table for support review"
+  ],
+  "explanation": "Reliable processing starts by recording a durable event in Dataverse so the integration has a recoverable source of truth. The system then attempts delivery to ERP and applies controlled retries for transient faults such as timeouts. Only after retry policy exhaustion should it route items to dead-letter handling for manual or automated replay. This sequence preserves consistency, observability, and supportability.",
+  "category": "Develop integrations"
+}

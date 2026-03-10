@@ -1,0 +1,25 @@
+{
+  "id": "pl400-client-scripting-best-practices",
+  "type": "multi",
+  "question": "Which two client scripting practices are recommended for maintainable model-driven customizations? (Choose two.)",
+  "options": [
+    {
+      "text": "Use namespaced JavaScript functions and avoid global pollution",
+      "correct": true
+    },
+    {
+      "text": "Hard-code environment-specific URLs in every function",
+      "correct": false
+    },
+    {
+      "text": "Fail gracefully and provide user-friendly messages for recoverable errors",
+      "correct": true
+    },
+    {
+      "text": "Duplicate the same logic in every form event handler",
+      "correct": false
+    }
+  ],
+  "explanation": "Namespacing improves maintainability and reduces collisions across web resources. Graceful error handling preserves user trust and improves supportability when transient issues occur. Hard-coded environment values cause deployment drift and fragile behavior. Repeating logic across handlers increases defects and maintenance cost; reusable functions are preferred.",
+  "category": "Extend the user experience"
+}

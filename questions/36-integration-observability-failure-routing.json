@@ -1,0 +1,24 @@
+{
+  "id": "pl400-integration-observability-failure-routing",
+  "question": "Which design most improves observability and recovery for integration failures across Power Platform workloads?",
+  "options": [
+    {
+      "text": "Use centralized logging, correlation IDs, and explicit dead-letter routing for exhausted retries",
+      "correct": true
+    },
+    {
+      "text": "Suppress failure logs to reduce telemetry storage",
+      "correct": false
+    },
+    {
+      "text": "Retry forever without escalation",
+      "correct": false
+    },
+    {
+      "text": "Notify only the original developer mailbox",
+      "correct": false
+    }
+  ],
+  "explanation": "Centralized telemetry with correlation IDs enables end-to-end tracing across flows, plugins, and external services. Dead-letter routing ensures failed messages are preserved for replay and root-cause analysis. Suppressing logs or retrying indefinitely hides operational risk and delays remediation. Recovery ownership should be role-based and documented rather than person-dependent.",
+  "category": "Develop integrations"
+}

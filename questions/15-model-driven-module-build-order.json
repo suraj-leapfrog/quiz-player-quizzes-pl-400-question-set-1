@@ -1,0 +1,19 @@
+{
+  "id": "pl400-model-driven-module-build-order",
+  "type": "ordering",
+  "question": "Arrange the steps to build a new model-driven app module in a maintainable order.",
+  "items": [
+    "Define site map areas and subareas",
+    "Create core Dataverse tables and relationships",
+    "Configure forms, views, and business rules",
+    "Assemble app module and run role-based validation"
+  ],
+  "correctOrder": [
+    "Create core Dataverse tables and relationships",
+    "Configure forms, views, and business rules",
+    "Define site map areas and subareas",
+    "Assemble app module and run role-based validation"
+  ],
+  "explanation": "Data model foundations should be created first because forms and views depend on schema stability. UI artifacts can then be configured using the finalized columns and relationships. Navigation design follows naturally after entities and user tasks are clear. Final assembly and role validation ensure the app behaves correctly for each audience.",
+  "category": "Create and configure Power Apps"
+}

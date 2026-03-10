@@ -1,0 +1,19 @@
+{
+  "id": "pl400-design-lifecycle-ordering",
+  "type": "ordering",
+  "question": "Arrange the technical design lifecycle steps in the correct order.",
+  "items": [
+    "Validate non-functional requirements and refine trade-offs",
+    "Document deployment and operations approach",
+    "Elicit requirements and constraints from stakeholders",
+    "Propose architecture options and select target design"
+  ],
+  "correctOrder": [
+    "Elicit requirements and constraints from stakeholders",
+    "Propose architecture options and select target design",
+    "Validate non-functional requirements and refine trade-offs",
+    "Document deployment and operations approach"
+  ],
+  "explanation": "Design quality depends on understanding requirements and constraints before selecting architecture. Once options are assessed, non-functional requirements such as performance, resilience, and security should validate the chosen approach. Final documentation then captures deployment, operations, and governance patterns for implementation teams. This sequence supports traceable and defensible solution decisions.",
+  "category": "Create a technical design"
+}

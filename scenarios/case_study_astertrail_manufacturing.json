@@ -1,0 +1,17 @@
+{
+  "id": "case_study_astertrail_manufacturing",
+  "tabs": [
+    {
+      "title": "Company Overview",
+      "content": "**AsterTrail Manufacturing** builds industrial cooling modules for food processing plants across North America. The company currently uses multiple disconnected line-of-business apps and spreadsheets to track quality incidents, warranty claims, and corrective actions. Leadership has approved a Power Platform initiative to standardize incident reporting and reduce mean time to resolution.\n\nThe solution must be used by plant operators, quality engineers, and regional compliance managers with different access boundaries."
+    },
+    {
+      "title": "Current Environment",
+      "content": "- A legacy ERP system remains the system of record for parts and vendor catalogs.\n- Plants have intermittent network quality during shift transitions.\n- Existing authentication is centralized in Microsoft Entra ID.\n- Incident photos are currently stored in shared drives without metadata standards."
+    },
+    {
+      "title": "Requirements",
+      "content": "**Technical Requirements:**\n- Build a model-driven app backed by Dataverse for incident lifecycle tracking.\n- Synchronize key incident outcomes to ERP near real-time.\n- Enforce reliable retry behavior for integration failures.\n\n**Security Requirements:**\n- Plant staff can view only their plant data.\n- Regional managers can view all plants in their region.\n- Compliance auditors require read-only access across all plants."
+    }
+  ]
+}

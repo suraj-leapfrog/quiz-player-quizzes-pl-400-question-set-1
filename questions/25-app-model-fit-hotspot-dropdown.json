@@ -1,0 +1,66 @@
+{
+  "id": "pl400-app-model-fit-hotspot-dropdown",
+  "type": "hotspot-dropdown",
+  "question": "Select the best app model or capability for each requirement in the fitboard.",
+  "image": "assets/images/pl400-app-fit-dropdown.svg",
+  "dropdowns": [
+    {
+      "label": "Requirement 1: Data-heavy operations with governed navigation.",
+      "position": {
+        "x": 67,
+        "y": 30
+      },
+      "options": [
+        "Canvas app",
+        "Model-driven app",
+        "Portal web page",
+        "Business rule"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "label": "Requirement 2: Pixel-level mobile-first user interactions.",
+      "position": {
+        "x": 67,
+        "y": 43
+      },
+      "options": [
+        "Model-driven app",
+        "Canvas app",
+        "Plugin step",
+        "Custom API"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "label": "Requirement 3: Offline support for custom inspection tasks.",
+      "position": {
+        "x": 67,
+        "y": 56
+      },
+      "options": [
+        "Canvas app offline strategy",
+        "Command bar",
+        "Duplicate rule",
+        "Virtual table"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "label": "Requirement 4: Quick analytics over Dataverse views.",
+      "position": {
+        "x": 67,
+        "y": 69
+      },
+      "options": [
+        "Model-driven dashboards",
+        "Plugin profiler",
+        "Field security profile",
+        "Business unit hierarchy"
+      ],
+      "correctIndex": 0
+    }
+  ],
+  "explanation": "Model-driven apps are typically strongest for data-intensive, process-governed experiences with standard navigation and role controls. Canvas apps provide fine-grained control for mobile interaction patterns and can be configured for offline scenarios. Analytics over Dataverse can be surfaced rapidly through model-driven dashboards and views. Selecting the right app model per requirement improves maintainability and user adoption.",
+  "category": "Create and configure Power Apps"
+}

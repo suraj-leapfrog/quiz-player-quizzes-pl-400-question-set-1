@@ -1,0 +1,24 @@
+{
+  "id": "pl400-canvas-delegation-query-design",
+  "question": "Which canvas app query pattern is most likely to scale for large Dataverse tables?",
+  "options": [
+    {
+      "text": "Use delegable filters and sorting against indexed columns",
+      "correct": true
+    },
+    {
+      "text": "Use non-delegable functions on all rows and rely on default row limit",
+      "correct": false
+    },
+    {
+      "text": "Copy data to local variables at startup for every table",
+      "correct": false
+    },
+    {
+      "text": "Disable pagination in galleries",
+      "correct": false
+    }
+  ],
+  "explanation": "Delegable expressions allow Dataverse to process filtering and ordering server-side, which is critical for large datasets. Indexed columns further improve query performance and responsiveness. Non-delegable patterns silently truncate the searchable dataset and can lead to incorrect user results. Loading all tables up front also increases startup time and memory consumption.",
+  "category": "Create and configure Power Apps"
+}

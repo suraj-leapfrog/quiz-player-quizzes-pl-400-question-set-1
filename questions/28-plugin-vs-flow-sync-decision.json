@@ -1,0 +1,24 @@
+{
+  "id": "pl400-plugin-vs-flow-sync-decision",
+  "question": "A business rule must block record save immediately when a policy condition fails. Which implementation is most appropriate?",
+  "options": [
+    {
+      "text": "Synchronous plugin in the transaction pipeline",
+      "correct": true
+    },
+    {
+      "text": "Scheduled cloud flow running every hour",
+      "correct": false
+    },
+    {
+      "text": "Power BI dashboard alert",
+      "correct": false
+    },
+    {
+      "text": "Email notification to reviewers",
+      "correct": false
+    }
+  ],
+  "explanation": "When the requirement is to stop invalid data before commit, synchronous plugin logic in the transaction pipeline is the strongest option. It executes server-side and enforces policy regardless of client type. Scheduled flows and alerts are asynchronous and cannot prevent the original save. Notification-only approaches detect issues after the fact rather than preventing them.",
+  "category": "Extend the platform"
+}

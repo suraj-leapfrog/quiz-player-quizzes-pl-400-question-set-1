@@ -1,0 +1,25 @@
+{
+  "id": "pl400-cinderdock-event-trigger-selection",
+  "question": "Based on the requirements for **CinderDock Logistics**, which integration trigger is most appropriate for responding to partner delay notifications in near real time?",
+  "caseStudy": "scenarios/case_study_cinderdock_logistics.json",
+  "options": [
+    {
+      "text": "A scheduled flow running every 24 hours",
+      "correct": false
+    },
+    {
+      "text": "A webhook-based event trigger from partner systems",
+      "correct": true
+    },
+    {
+      "text": "Manual import from CSV files at end of day",
+      "correct": false
+    },
+    {
+      "text": "A business rule on a model-driven form",
+      "correct": false
+    }
+  ],
+  "explanation": "Webhook-style event triggers are designed for low-latency reaction to external system events and align with near real-time exception handling goals. Scheduled polling at long intervals introduces avoidable detection delays. Manual CSV imports are operationally slow and error-prone for bursty logistics events. Business rules operate inside app interaction context and cannot replace external event ingestion.",
+  "category": "Develop integrations"
+}

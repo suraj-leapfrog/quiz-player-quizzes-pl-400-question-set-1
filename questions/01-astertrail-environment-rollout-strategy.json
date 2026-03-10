@@ -1,0 +1,25 @@
+{
+  "id": "pl400-astertrail-environment-rollout",
+  "question": "Based on the requirements for **AsterTrail Manufacturing**, which environment strategy is the most appropriate for introducing the incident solution across plants while controlling release risk?",
+  "caseStudy": "scenarios/case_study_astertrail_manufacturing.json",
+  "options": [
+    {
+      "text": "Develop directly in production and export unmanaged patches weekly",
+      "correct": false
+    },
+    {
+      "text": "Use separate dev, test, and production environments with managed solution promotion",
+      "correct": true
+    },
+    {
+      "text": "Use one shared environment for all plants to simplify support",
+      "correct": false
+    },
+    {
+      "text": "Create a new production environment per feature branch",
+      "correct": false
+    }
+  ],
+  "explanation": "A staged ALM approach with distinct development, test, and production environments provides the best balance between agility and governance for a multi-plant rollout. Managed solution promotion reduces accidental drift and supports predictable deployments. Developing directly in production increases outage and regression risk, while a single shared environment for all plants weakens isolation and testing confidence. Creating production environments per feature branch is operationally expensive and misaligned with controlled enterprise release management.",
+  "category": "Create a technical design"
+}

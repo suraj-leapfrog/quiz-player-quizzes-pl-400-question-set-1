@@ -1,0 +1,25 @@
+{
+  "id": "pl400-flow-error-handling-constructs",
+  "type": "multi",
+  "question": "Which two Power Automate techniques improve resilient error handling in production flows? (Choose two.)",
+  "options": [
+    {
+      "text": "Configure run-after branches for failed and timed-out actions",
+      "correct": true
+    },
+    {
+      "text": "Place all actions in one flat branch with no scopes",
+      "correct": false
+    },
+    {
+      "text": "Use scoped try/catch-like structure with explicit logging",
+      "correct": true
+    },
+    {
+      "text": "Disable error notifications to reduce alert fatigue",
+      "correct": false
+    }
+  ],
+  "explanation": "Run-after conditions and scoped branches create explicit control paths for failure states. This enables deterministic remediation, logging, and escalation behaviors. Flat, monolithic flows are difficult to diagnose and often hide partial failures. Suppressing alerts without proper observability increases mean time to recovery.",
+  "category": "Create and configure Power Automate"
+}

@@ -1,0 +1,24 @@
+{
+  "id": "pl400-custom-api-vs-action-selection",
+  "question": "A team needs a reusable operation with strict parameter contracts and plugin extensibility. Which choice is most appropriate?",
+  "options": [
+    {
+      "text": "Create a Custom API and implement logic through plugin steps",
+      "correct": true
+    },
+    {
+      "text": "Use only a personal cloud flow with manual trigger",
+      "correct": false
+    },
+    {
+      "text": "Store logic in client form scripts and call from ribbon",
+      "correct": false
+    },
+    {
+      "text": "Create duplicate tables for each operation variant",
+      "correct": false
+    }
+  ],
+  "explanation": "Custom API is designed for reusable, strongly defined server operations and supports robust extension through plugin logic. It provides clearer contracts for multiple client channels than ad hoc client scripts. Personal flows are not a strong enterprise integration surface for governed, reusable operations. Duplicating tables to represent operation variants introduces unnecessary data complexity.",
+  "category": "Extend the platform"
+}

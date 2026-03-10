@@ -1,0 +1,24 @@
+{
+  "id": "pl400-client-api-notification-approach",
+  "question": "Which client-side approach is best for showing contextual warnings on a model-driven form when a field value crosses a threshold?",
+  "options": [
+    {
+      "text": "Use form scripting with the Client API to set notifications based on current values",
+      "correct": true
+    },
+    {
+      "text": "Modify database records directly from browser storage",
+      "correct": false
+    },
+    {
+      "text": "Rebuild the app as a portal",
+      "correct": false
+    },
+    {
+      "text": "Create a scheduled flow that runs hourly",
+      "correct": false
+    }
+  ],
+  "explanation": "The Client API is designed for real-time form interactions such as notifications, visibility changes, and validation guidance. It gives users immediate feedback without waiting for asynchronous processes. Browser storage cannot safely enforce enterprise data logic. Scheduled flows are useful for back-end automation but do not provide instant in-form feedback.",
+  "category": "Extend the user experience"
+}

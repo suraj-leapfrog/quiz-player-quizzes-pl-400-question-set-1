@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <rect width="800" height="600" fill="#F7FBFF"/>
+  <rect x="40" y="40" width="720" height="520" rx="12" fill="#FFFFFF" stroke="#0078D4" stroke-width="2"/>
+  <text x="60" y="80" font-family="Segoe UI, Arial" font-size="24" font-weight="700" fill="#004578">BlueOrbit Workflow Selection Matrix</text>
+  <text x="60" y="108" font-family="Segoe UI, Arial" font-size="14" fill="#275D93">Select the most suitable platform capability for each scenario</text>
+
+  <rect x="70" y="140" width="660" height="360" rx="8" fill="#FAFCFF" stroke="#B4D6FA"/>
+  <line x1="70" y1="210" x2="730" y2="210" stroke="#B4D6FA"/>
+  <line x1="70" y1="290" x2="730" y2="290" stroke="#B4D6FA"/>
+  <line x1="70" y1="370" x2="730" y2="370" stroke="#B4D6FA"/>
+  <line x1="500" y1="140" x2="500" y2="500" stroke="#B4D6FA"/>
+
+  <text x="90" y="185" font-family="Segoe UI, Arial" font-size="15" fill="#004578">Scenario A: Status-based command visibility on visit form</text>
+  <text x="90" y="265" font-family="Segoe UI, Arial" font-size="15" fill="#004578">Scenario B: Restrict sensitive diagnosis columns</text>
+  <text x="90" y="345" font-family="Segoe UI, Arial" font-size="15" fill="#004578">Scenario C: Escalate overdue follow-up tasks</text>
+  <text x="90" y="425" font-family="Segoe UI, Arial" font-size="15" fill="#004578">Scenario D: Fast mobile check-in interactions</text>
+
+  <rect x="520" y="160" width="180" height="32" rx="6" fill="#E8F3FF" stroke="#0078D4"/>
+  <rect x="520" y="240" width="180" height="32" rx="6" fill="#E8F3FF" stroke="#0078D4"/>
+  <rect x="520" y="320" width="180" height="32" rx="6" fill="#E8F3FF" stroke="#0078D4"/>
+  <rect x="520" y="400" width="180" height="32" rx="6" fill="#E8F3FF" stroke="#0078D4"/>
+  <text x="540" y="181" font-family="Segoe UI, Arial" font-size="12" fill="#004578">Select answer ▾</text>
+  <text x="540" y="261" font-family="Segoe UI, Arial" font-size="12" fill="#004578">Select answer ▾</text>
+  <text x="540" y="341" font-family="Segoe UI, Arial" font-size="12" fill="#004578">Select answer ▾</text>
+  <text x="540" y="421" font-family="Segoe UI, Arial" font-size="12" fill="#004578">Select answer ▾</text>
+</svg>
