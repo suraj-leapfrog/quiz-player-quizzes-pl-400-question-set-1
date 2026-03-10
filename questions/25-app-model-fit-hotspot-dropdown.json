@@ -7,7 +7,7 @@
     {
       "label": "Requirement 1: Data-heavy operations with governed navigation.",
       "position": {
-        "x": 67,
+        "x": 77,
         "y": 30
       },
       "options": [
@@ -21,7 +21,7 @@
     {
       "label": "Requirement 2: Pixel-level mobile-first user interactions.",
       "position": {
-        "x": 67,
+        "x": 77,
         "y": 43
       },
       "options": [
@@ -35,7 +35,7 @@
     {
       "label": "Requirement 3: Offline support for custom inspection tasks.",
       "position": {
-        "x": 67,
+        "x": 77,
         "y": 56
       },
       "options": [
@@ -49,7 +49,7 @@
     {
       "label": "Requirement 4: Quick analytics over Dataverse views.",
       "position": {
-        "x": 67,
+        "x": 77,
         "y": 69
       },
       "options": [

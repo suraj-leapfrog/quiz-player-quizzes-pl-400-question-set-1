@@ -8,7 +8,7 @@
     {
       "label": "Scenario A: Status-based command visibility on visit form.",
       "position": {
-        "x": 67,
+        "x": 77,
         "y": 30
       },
       "options": [
@@ -22,7 +22,7 @@
     {
       "label": "Scenario B: Restrict sensitive diagnosis columns.",
       "position": {
-        "x": 67,
+        "x": 77,
         "y": 43
       },
       "options": [
@@ -36,7 +36,7 @@
     {
       "label": "Scenario C: Escalate overdue follow-up tasks.",
       "position": {
-        "x": 67,
+        "x": 77,
         "y": 56
       },
       "options": [
@@ -50,7 +50,7 @@
     {
       "label": "Scenario D: Fast mobile check-in interactions.",
       "position": {
-        "x": 67,
+        "x": 77,
         "y": 69
       },
       "options": [
